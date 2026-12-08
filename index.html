@@ -4,121 +4,132 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#17243d">
-  <title>THE SECRET GARDEN OF LIGHTS | Ledys</title>
+  <title>The Secret Garden of Lights | Ledys</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Great+Vibes&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Great+Vibes&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="estilos.css">
 </head>
 <body>
-  <div class="sky" aria-hidden="true"></div>
-  <div class="ambient ambient-one" aria-hidden="true"></div>
-  <div class="ambient ambient-two" aria-hidden="true"></div>
-  <div class="sparkle-layer" id="sparkleLayer" aria-hidden="true"></div>
-
-  <button class="music-toggle" id="musicToggle" type="button" aria-pressed="false" title="Activar o pausar música">
-    <span class="music-icon">♫</span><span id="musicLabel">Música apagada</span>
-  </button>
+  <div class="sky" aria-hidden="true">
+    <span class="star s1"></span><span class="star s2"></span><span class="star s3"></span>
+    <span class="star s4"></span><span class="star s5"></span><span class="star s6"></span>
+    <span class="glow-orb orb1"></span><span class="glow-orb orb2"></span>
+  </div>
 
   <main>
-    <!-- PORTADA / PORTÓN -->
-    <section class="screen active" id="welcomeScreen">
-      <div class="gate-scene">
-        <div class="moon"></div>
-        <p class="eyebrow">UN REGALO HECHO CON AMOR</p>
-        <h1 class="main-title">THE SECRET<br><span>GARDEN</span> OF LIGHTS</h1>
-        <div class="floral-rule"><span>✦</span></div>
+    <!-- PORTADA: deliberadamente no contiene calendario ni capítulos -->
+    <section id="coverScreen" class="screen cover-screen active">
+      <div class="cover-frame">
+        <div class="cover-kicker">UNA EXPERIENCIA HECHA CON CARIÑO</div>
+        <div class="gate-scene" aria-hidden="true">
+          <div class="gate-arch"></div>
+          <div class="gate-left"><span>✦</span><i></i><i></i><i></i></div>
+          <div class="gate-right"><span>✦</span><i></i><i></i><i></i></div>
+          <div class="gate-light"></div>
+          <div class="gate-flowers">❀　✿　❀</div>
+        </div>
+        <p class="eyebrow">BIENVENIDA A UN LUGAR ESPECIAL</p>
+        <h1 class="cover-title">The Secret Garden<br><em>of Lights</em></h1>
+        <div class="recipient">LEDYS</div>
         <p class="dedication">Para una mujer maravillosa</p>
-        <p class="recipient">LEDYS</p>
-        <p class="intro-copy">Hay jardines que florecen con flores<br>y otros que florecen con cariño.</p>
-        <div class="gate-wrap" aria-hidden="true">
-          <div class="gate gate-left"><span>✧</span><i></i><b></b></div>
-          <div class="gate gate-right"><span>✧</span><i></i><b></b></div>
-          <div class="gate-glow"></div>
-          <div class="gate-path"></div>
-        </div>
-        <button class="primary-button" id="openGate" type="button">Entrar al jardín <span>✧</span></button>
-        <p class="tiny-note">31 pequeños momentos esperan por ti</p>
+        <div class="ornament"><span></span> ✧ <span></span></div>
+        <button id="enterGarden" class="gold-button">Entrar al jardín <span>✧</span></button>
+        <p class="cover-foot">31 pequeños destellos preparados para ti</p>
       </div>
     </section>
 
-    <!-- CAMINO -->
-    <section class="screen" id="pathScreen">
-      <div class="path-card">
-        <p class="eyebrow">BIENVENIDA A TU JARDÍN</p>
-        <h2 class="script-heading">Un camino de luz</h2>
-        <p class="body-copy">Sigue las pequeñas luces. Al final del sendero encontrarás una historia preparada especialmente para ti.</p>
-        <div class="light-path" aria-hidden="true">
-          <span>✦</span><span>✧</span><span>✦</span><span>✧</span><span>✦</span>
-        </div>
-        <div class="garden-arch"><span>❧</span><strong>LEDYS</strong><span>❧</span></div>
-        <button class="primary-button" id="continueToLetter" type="button">Descubrir la carta <span>♡</span></button>
+    <!-- JARDÍN + CARTA -->
+    <section id="letterScreen" class="screen garden-screen">
+      <div class="garden-backdrop">
+        <div class="moon"></div>
+        <div class="garden-arch arch-one"></div><div class="garden-arch arch-two"></div>
+        <div class="fountain"><div class="water"></div><div class="basin"></div></div>
+        <div class="lantern lantern-a">✧</div><div class="lantern lantern-b">✧</div>
+        <div class="rose rose-a">✿</div><div class="rose rose-b">❀</div><div class="rose rose-c">✿</div>
+        <div class="garden-path"></div>
       </div>
-    </section>
-
-    <!-- CARTA -->
-    <section class="screen" id="letterScreen">
-      <div class="letter-scene">
+      <div class="letter-card">
+        <div class="card-ornament">✧ ❀ ✧</div>
         <p class="eyebrow">UNA CARTA DESDE EL CORAZÓN</p>
-        <article class="welcome-letter">
-          <div class="letter-ornament">❧ ✦ ❧</div>
-          <h2>Para alguien verdaderamente especial</h2>
-          <p>Hay personas que hacen que una familia tenga un brillo diferente. Personas cuya presencia, cariño y manera de ser dejan huellas bonitas en quienes tienen la suerte de compartir la vida con ellas.</p>
-          <p>Hoy queremos regalarte algo más que un calendario: 31 pequeños momentos para recordarte cuánto vales, cuánto te apreciamos y lo importante que eres para nosotros.</p>
-          <p>Que cada página que descubras te regale una sonrisa, te recuerde lo especial que eres y te acompañe con un poquito de la alegría que mereces.</p>
-          <p class="letter-signature">Con muchísimo cariño,<br><span>tu familia ♡</span></p>
-          <div class="letter-ornament bottom">✦ ❧ ✦</div>
-        </article>
-        <button class="primary-button" id="openBook" type="button">Abrir el libro mágico <span>✧</span></button>
+        <h2>Querida Ledys</h2>
+        <div class="letter-rule"></div>
+        <p>Hoy queremos abrirte las puertas de un jardín creado especialmente para ti. Cada luz representa un detalle, cada flor guarda un deseo y cada página es una pequeña forma de recordarte lo importante que eres.</p>
+        <p>Que nunca te falten motivos para sonreír, personas que te quieran bonito y momentos que se conviertan en recuerdos inolvidables. Gracias por ser parte de nuestra familia y por todo lo bonito que aportas a quienes te rodean.</p>
+        <p class="letter-signoff">Con mucho cariño,<br><strong>tus hijos y sobrinos</strong></p>
+        <button id="toBookGarden" class="gold-button">Continuar al jardín <span>✧</span></button>
       </div>
     </section>
 
-    <!-- LIBRO / ÍNDICE -->
-    <section class="screen" id="bookScreen">
-      <div class="book-heading">
-        <p class="eyebrow">EL LIBRO DE LOS 31 DESTELLOS</p>
-        <h2 class="script-heading">El jardín de Ledys</h2>
-        <p class="body-copy">Cada capítulo guarda una pequeña sorpresa. Los que aún duermen se abrirán cuando llegue su día.</p>
+    <!-- JARDÍN INTERIOR: el libro se ve, el índice todavía no -->
+    <section id="bookGardenScreen" class="screen garden-screen">
+      <div class="garden-backdrop richer">
+        <div class="moon"></div>
+        <div class="garden-arch arch-one"></div><div class="garden-arch arch-two"></div>
+        <div class="fountain"><div class="water"></div><div class="basin"></div></div>
+        <div class="lantern lantern-a">✧</div><div class="lantern lantern-b">✧</div>
+        <div class="rose rose-a">✿</div><div class="rose rose-b">❀</div><div class="rose rose-c">✿</div>
+        <div class="garden-path"></div>
+      </div>
+      <div class="garden-heading">
+        <p class="eyebrow">EL JARDÍN TE ESTABA ESPERANDO</p>
+        <h2>Un mundo de pequeños tesoros</h2>
+        <p>Acércate al libro para descubrir las sorpresas que guarda.</p>
+      </div>
+      <button id="openBook" class="magic-book" aria-label="Abrir el libro mágico">
+        <span class="book-spark spark-left">✧</span>
+        <span class="book-cover">
+          <span class="book-border">
+            <span class="book-leaves">❧</span>
+            <span class="book-small">LOS SECRETOS DE</span>
+            <span class="book-name">Ledys</span>
+            <span class="book-subtitle">31 destellos de cariño</span>
+            <span class="book-gem">✦</span>
+          </span>
+        </span>
+        <span class="book-pages"></span>
+        <span class="book-hint">Toca el libro para abrirlo</span>
+        <span class="book-spark spark-right">✧</span>
+      </button>
+      <button id="musicToggle" class="music-toggle" aria-label="Activar o pausar música">♫ <span>Música</span></button>
+    </section>
+
+    <!-- ÍNDICE DEL LIBRO -->
+    <section id="indexScreen" class="screen index-screen">
+      <div class="index-top">
+        <button class="text-button" id="backToGarden">← Volver al jardín</button>
+        <div class="index-title">
+          <p class="eyebrow">EL LIBRO DE LOS 31 DESTELLOS</p>
+          <h2>Elige una página, Ledys</h2>
+          <p>Los capítulos se abren a medida que llegan los días de diciembre.</p>
+        </div>
       </div>
       <div class="open-book">
         <div class="book-spine"></div>
-        <section class="book-page left-page">
-          <div class="page-corner">✦</div>
-          <h3>Primeros destellos</h3>
-          <div class="chapter-list" id="chapterListLeft"></div>
-          <div class="page-number">I</div>
-        </section>
-        <section class="book-page right-page">
-          <div class="page-corner">✦</div>
-          <h3>Luces que permanecen</h3>
-          <div class="chapter-list" id="chapterListRight"></div>
-          <div class="page-number">II</div>
-        </section>
+        <div class="book-page left-page"><div class="page-heading">El jardín de los recuerdos</div><div id="leftChapters" class="chapter-list"></div></div>
+        <div class="book-page right-page"><div class="page-heading">La luz de cada día</div><div id="rightChapters" class="chapter-list"></div></div>
       </div>
-      <div class="book-footer">
-        <p id="progressText">El jardín guarda 31 sorpresas.</p>
-        <button class="subtle-button" id="backToLetter" type="button">← Volver a la carta</button>
+      <p class="unlock-note">✦ Las páginas doradas están listas para descubrirse. Las demás esperan su día. ✦</p>
+    </section>
+
+    <!-- CONTENIDO DE CADA CAPÍTULO -->
+    <section id="chapterScreen" class="screen chapter-screen">
+      <button id="backToIndex" class="text-button chapter-back">← Volver al libro</button>
+      <div class="chapter-stage">
+        <div class="chapter-object" id="chapterObject"><span id="objectIcon">✉</span></div>
+        <p class="eyebrow" id="chapterNumber">CAPÍTULO 1</p>
+        <h2 id="chapterTitle"></h2>
+        <div class="ornament"><span></span> ✧ <span></span></div>
+        <p id="chapterMessage" class="chapter-message"></p>
+        <p id="chapterWish" class="chapter-wish"></p>
+        <button id="chapterDone" class="gold-button">Cerrar este tesoro <span>✧</span></button>
       </div>
-      <p class="unlock-hint">Los capítulos se desbloquean cada día, del 1 al 31 de diciembre de 2026.</p>
     </section>
   </main>
 
-  <!-- MODAL DE CAPÍTULO -->
-  <div class="chapter-overlay" id="chapterOverlay" aria-hidden="true">
-    <div class="chapter-modal" role="dialog" aria-modal="true" aria-labelledby="surpriseTitle">
-      <button class="close-modal" id="closeChapter" type="button" aria-label="Cerrar">×</button>
-      <div class="modal-topline">THE SECRET GARDEN OF LIGHTS</div>
-      <div class="surprise-object" id="surpriseObject" aria-hidden="true"><span>✧</span></div>
-      <p class="chapter-number" id="surpriseNumber">CAPÍTULO 01</p>
-      <h2 id="surpriseTitle">El comienzo de la magia</h2>
-      <div class="gold-divider">✦ ❧ ✦</div>
-      <div class="surprise-message" id="surpriseMessage"></div>
-      <div class="surprise-extra" id="surpriseExtra"></div>
-      <p class="modal-signature">Con cariño, tu familia ♡</p>
-    </div>
-  </div>
-
-  <footer>HECHO CON CARIÑO · DICIEMBRE 2026</footer>
+  <audio id="gardenMusic" loop preload="none">
+    <source src="https://cdn.pixabay.com/download/audio/2022/10/25/audio_946b2e5c3d.mp3?filename=relaxing-145038.mp3" type="audio/mpeg">
+  </audio>
   <script src="app.js"></script>
 </body>
 </html>
